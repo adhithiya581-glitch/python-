@@ -10,8 +10,8 @@ This repository contains my python practice program
 
 2.Divisible by 5 or not
 
-3.Armmstrong or not
+3.Armstrong or not
 
-4.finddind even or odd
+4.findind even or odd
 
 #Author Adhithiya
